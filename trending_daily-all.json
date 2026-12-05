@@ -1,13 +1,16 @@
 [
-{"description": "Skills for Real Engineers. Straight from my .agents directory.", "language": "Shell", "repo": "skills", "new_stars": 694, "stars": 339862, "owner": "mattpocock", "forks": 28772},
-{"description": "Bitcoin Core integration/staging tree", "language": "C++", "repo": "bitcoin", "new_stars": 49, "stars": 91132, "owner": "bitcoin", "forks": 39569},
-{"description": "The Open Standard for Generative UI", "language": "TypeScript", "repo": "openui", "new_stars": 231, "stars": 17516, "owner": "thesysdev", "forks": 1236},
-{"description": null, "language": "Python", "repo": "openworker", "new_stars": 297, "stars": 20566, "owner": "andrewyng", "forks": 2993},
-{"description": "\ud83c\udf93 Um caminho para a educa\u00e7\u00e3o autodidata em Ci\u00eancia da Computa\u00e7\u00e3o!", "language": null, "repo": "ciencia-da-computacao", "new_stars": 59, "stars": 21366, "owner": "Universidade-Livre", "forks": 1768},
-{"description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty", "language": "Kotlin", "repo": "Droidspaces-OSS", "new_stars": 135, "stars": 3214, "owner": "ravindu644", "forks": 400},
-{"description": "Autonomous Hacking Agent for Red Team", "language": "Python", "repo": "Decepticon", "new_stars": 28, "stars": 7349, "owner": "BitterSecurity", "forks": 1485},
-{"description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.", "language": "TypeScript", "repo": "infisical", "new_stars": 66, "stars": 31526, "owner": "Infisical", "forks": 2616},
-{"description": "Cursor plugin specification and official plugins", "language": "TypeScript", "repo": "plugins", "new_stars": 279, "stars": 21744, "owner": "cursor", "forks": 2671},
-{"description": "Chrome DevTools for coding agents", "language": "TypeScript", "repo": "chrome-devtools-mcp", "new_stars": 158, "stars": 60722, "owner": "ChromeDevTools", "forks": 4948},
-{"description": "TradingAgents: Towards Agentic Finance Research", "language": "TypeScript", "repo": "TradingAgents", "new_stars": 215, "stars": 125339, "owner": "TauricResearch", "forks": 23968}
+{"description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.", "language": "TypeScript", "repo": "infisical", "new_stars": 513, "stars": 31782, "owner": "Infisical", "forks": 2668},
+{"description": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar", "language": "Python", "repo": "omlx", "new_stars": 75, "stars": 24393, "owner": "jundot", "forks": 2311},
+{"description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.", "language": "Python", "repo": "unsloth", "new_stars": 175, "stars": 81078, "owner": "unslothai", "forks": 7626},
+{"description": "Skills for Real Engineers. Straight from my .agents directory.", "language": "Shell", "repo": "skills", "new_stars": 1117, "stars": 340244, "owner": "mattpocock", "forks": 28831},
+{"description": "Bitcoin Core integration/staging tree", "language": "C++", "repo": "bitcoin", "new_stars": 309, "stars": 91236, "owner": "bitcoin", "forks": 39612},
+{"description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.", "language": "C++", "repo": "Strata", "new_stars": 787, "stars": 51756, "owner": "Niko1221", "forks": 5953},
+{"description": "LLM inference in C/C++", "language": "C++", "repo": "llama.cpp", "new_stars": 169, "stars": 137515, "owner": "ggml-org", "forks": 26610},
+{"description": "Cursor plugin specification and official plugins", "language": "TypeScript", "repo": "plugins", "new_stars": 276, "stars": 21841, "owner": "cursor", "forks": 2710},
+{"description": "The Open Standard for Generative UI", "language": "TypeScript", "repo": "openui", "new_stars": 969, "stars": 17944, "owner": "thesysdev", "forks": 1285},
+{"description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)", "language": "Python", "repo": "free-claude-code", "new_stars": 388, "stars": 77061, "owner": "Alishahryar1", "forks": 12012},
+{"description": "A guide on how to use the Figma MCP server", "language": "Python", "repo": "mcp-server-guide", "new_stars": 36, "stars": 2337, "owner": "figma", "forks": 255},
+{"description": "Chrome DevTools for coding agents", "language": "TypeScript", "repo": "chrome-devtools-mcp", "new_stars": 346, "stars": 60887, "owner": "ChromeDevTools", "forks": 4985},
+{"description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.", "language": null, "repo": "awesome-design-md", "new_stars": 1682, "stars": 134433, "owner": "VoltAgent", "forks": 14744},
+{"description": "Self-hostable CRM template for WhatsApp \u2014 shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.", "language": "TypeScript", "repo": "wacrm", "new_stars": 156, "stars": 3172, "owner": "ArnasDon", "forks": 7299}
 ]

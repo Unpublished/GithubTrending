@@ -1,10 +1,9 @@
 [
-{"description": "Offline, privacy-first grammar checker. Fast, open-source, Rust-powered", "language": "Rust", "repo": "harper", "new_stars": 26, "stars": 18205, "owner": "Automattic", "forks": 893},
-{"description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.", "language": "Rust", "repo": "magnitude", "new_stars": 152, "stars": 9746, "owner": "magnitudedev", "forks": 728},
-{"description": "Browser automation CLI for AI agents", "language": "Rust", "repo": "agent-browser", "new_stars": 190, "stars": 55572, "owner": "vercel-labs", "forks": 3873},
-{"description": "Anki is a smart spaced repetition flashcard program", "language": "Rust", "repo": "anki", "new_stars": 30, "stars": 33257, "owner": "ankitects", "forks": 3478},
-{"description": "programmatic video rendering framework that is actually fast", "language": "Rust", "repo": "fframes", "new_stars": 481, "stars": 5358, "owner": "dmtrKovalenko", "forks": 159},
-{"description": "Fast Rust bundler for JavaScript/TypeScript with Rollup-compatible API.", "language": "Rust", "repo": "rolldown", "new_stars": 12, "stars": 14176, "owner": "rolldown", "forks": 1041},
-{"description": "A modern TLS library in Rust", "language": "Rust", "repo": "rustls", "new_stars": 23, "stars": 7913, "owner": "rustls", "forks": 969},
-{"description": "A high-performance inference engine for AI models", "language": "Rust", "repo": "uzu", "new_stars": 8, "stars": 3490, "owner": "trymirai", "forks": 254}
+{"description": "programmatic video rendering framework that is actually fast", "language": "Rust", "repo": "fframes", "new_stars": 523, "stars": 5588, "owner": "dmtrKovalenko", "forks": 166},
+{"description": "This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.", "language": "Rust", "repo": "comprehensive-rust", "new_stars": 9, "stars": 33628, "owner": "google", "forks": 2113},
+{"description": "A modern TLS library in Rust", "language": "Rust", "repo": "rustls", "new_stars": 21, "stars": 7926, "owner": "rustls", "forks": 971},
+{"description": "Algorithm powering the For You feed on X", "language": "Rust", "repo": "x-algorithm", "new_stars": 14, "stars": 34572, "owner": "xai-org", "forks": 5558},
+{"description": "The Most Private Anti-Detect Browser \ud83c\udf69", "language": "Rust", "repo": "donutbrowser", "new_stars": 66, "stars": 4583, "owner": "donutbrowser", "forks": 489},
+{"description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.", "language": "Rust", "repo": "cua", "new_stars": 113, "stars": 34316, "owner": "trycua", "forks": 2587},
+{"description": "HydraDB - fast graph database on object storage", "language": "Rust", "repo": "hydradb", "new_stars": 16, "stars": 13150, "owner": "hydra-db", "forks": 5358}
 ]

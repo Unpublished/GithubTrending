@@ -1,12 +1,12 @@
 [
-{"description": "Bitcoin Core integration/staging tree", "language": "C++", "repo": "bitcoin", "new_stars": 307, "stars": 91347, "owner": "bitcoin", "forks": 39665},
-{"description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.", "language": "C++", "repo": "Strata", "new_stars": 804, "stars": 52199, "owner": "Niko1221", "forks": 6045},
-{"description": "LLM inference in C/C++", "language": "C++", "repo": "llama.cpp", "new_stars": 173, "stars": 137705, "owner": "ggml-org", "forks": 26686},
-{"description": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.", "language": "C++", "repo": "FreeCAD", "new_stars": 43, "stars": 36135, "owner": "FreeCAD", "forks": 6523},
-{"description": "GoogleTest - Google Testing and Mocking Framework", "language": "C++", "repo": "googletest", "new_stars": 7, "stars": 39829, "owner": "google", "forks": 11028},
-{"description": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.", "language": "C++", "repo": "Tools3000", "new_stars": 28, "stars": 624, "owner": "yuan278501381", "forks": 51},
-{"description": "Official inference framework for 1-bit LLMs", "language": "C++", "repo": "BitNet", "new_stars": 19, "stars": 42702, "owner": "microsoft", "forks": 4043},
-{"description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.", "language": "C++", "repo": "BigMoeOnEdge", "new_stars": 48, "stars": 1408, "owner": "Helldez", "forks": 146},
-{"description": "The JavaScript / Wasm runtime that powers Cloudflare Workers", "language": "C++", "repo": "workerd", "new_stars": 65, "stars": 9613, "owner": "cloudflare", "forks": 861},
-{"description": "The 2013 edition of the Source SDK", "language": "C++", "repo": "source-sdk-2013", "new_stars": 23, "stars": 10212, "owner": "ValveSoftware", "forks": 3131}
+{"description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.", "language": "C++", "repo": "Strata", "new_stars": 1171, "stars": 52970, "owner": "Niko1221", "forks": 6101},
+{"description": "Bitcoin Core integration/staging tree", "language": "C++", "repo": "bitcoin", "new_stars": 276, "stars": 91494, "owner": "bitcoin", "forks": 39678},
+{"description": "LLM inference in C/C++", "language": "C++", "repo": "llama.cpp", "new_stars": 456, "stars": 137864, "owner": "ggml-org", "forks": 26717},
+{"description": "A local inference engine for Apple silicon, built around the model.", "language": "C++", "repo": "splash", "new_stars": 95, "stars": 3390, "owner": "incoai", "forks": 324},
+{"description": "A Pokemon Gen-1 Tamagotchi for the Waveshare ESP32-S3-Touch-AMOLED-1.75 round display \u2014 open firmware + one-click web installer. Case remixed from yoyothechicken's Pokeball.", "language": "C++", "repo": "TamaPoke", "new_stars": 5, "stars": 382, "owner": "socquique", "forks": 184},
+{"description": "Audio Plugin for Audio to MIDI transcription using deep learning.", "language": "C++", "repo": "NeuralNote", "new_stars": 26, "stars": 3639, "owner": "DamRsn", "forks": 272},
+{"description": "A fast usermode x86 and x86-64 emulator for Arm64 Linux", "language": "C++", "repo": "FEX", "new_stars": 5, "stars": 8490, "owner": "FEX-Emu", "forks": 512},
+{"description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.", "language": "C++", "repo": "BigMoeOnEdge", "new_stars": 48, "stars": 1415, "owner": "Helldez", "forks": 146},
+{"description": "Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.", "language": "C++", "repo": "Cataclysm-DDA", "new_stars": 10, "stars": 13621, "owner": "CleverRaven", "forks": 4765},
+{"description": "Fast and minimalist 3D viewer.", "language": "C++", "repo": "f3d", "new_stars": 14, "stars": 5161, "owner": "f3d-app", "forks": 524}
 ]

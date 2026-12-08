@@ -1,10 +1,12 @@
 [
-{"description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.", "language": "Rust", "repo": "magnitude", "new_stars": 1026, "stars": 11989, "owner": "magnitudedev", "forks": 969},
-{"description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.", "language": "Rust", "repo": "mail", "new_stars": 270, "stars": 3149, "owner": "flectar", "forks": 263},
-{"description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.", "language": "Rust", "repo": "usque-app", "new_stars": 40, "stars": 645, "owner": "GeorgeXie2333", "forks": 96},
-{"description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.", "language": "Rust", "repo": "cua", "new_stars": 342, "stars": 34965, "owner": "trycua", "forks": 2627},
-{"description": "A high-performance inference engine for AI models", "language": "Rust", "repo": "uzu", "new_stars": 24, "stars": 3574, "owner": "trymirai", "forks": 258},
-{"description": "The Most Private Anti-Detect Browser \ud83c\udf69", "language": "Rust", "repo": "donutbrowser", "new_stars": 95, "stars": 4879, "owner": "donutbrowser", "forks": 529},
-{"description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust", "language": "Rust", "repo": "photocraft", "new_stars": 221, "stars": 83584, "owner": "storytold", "forks": 14612},
-{"description": "programmatic video rendering framework that is actually fast", "language": "Rust", "repo": "fframes", "new_stars": 252, "stars": 6345, "owner": "dmtrKovalenko", "forks": 198}
+{"description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.", "language": "Rust", "repo": "magnitude", "new_stars": 1416, "stars": 12625, "owner": "magnitudedev", "forks": 1070},
+{"description": "The Rust package manager", "language": "Rust", "repo": "cargo", "new_stars": 12, "stars": 15894, "owner": "rust-lang", "forks": 3287},
+{"description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.", "language": "Rust", "repo": "mail", "new_stars": 932, "stars": 3481, "owner": "flectar", "forks": 318},
+{"description": "Empowering everyone to build reliable and efficient software.", "language": "Rust", "repo": "rust", "new_stars": 70, "stars": 122558, "owner": "rust-lang", "forks": 16656},
+{"description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.", "language": "Rust", "repo": "rustdesk", "new_stars": 278, "stars": 134009, "owner": "rustdesk", "forks": 21928},
+{"description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore", "language": "Rust", "repo": "ripgrep", "new_stars": 54, "stars": 70953, "owner": "BurntSushi", "forks": 3430},
+{"description": "An HTTP library for Rust", "language": "Rust", "repo": "hyper", "new_stars": 21, "stars": 16610, "owner": "hyperium", "forks": 1868},
+{"description": "Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.", "language": "Rust", "repo": "netwatch", "new_stars": 19, "stars": 4118, "owner": "matthart1983", "forks": 205},
+{"description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.", "language": "Rust", "repo": "cua", "new_stars": 342, "stars": 35082, "owner": "trycua", "forks": 2630},
+{"description": "The build system for coding agents.", "language": "Rust", "repo": "turborepo", "new_stars": 14, "stars": 31451, "owner": "vercel", "forks": 2520}
 ]

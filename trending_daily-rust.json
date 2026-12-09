@@ -1,12 +1,12 @@
 [
-{"description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.", "language": "Rust", "repo": "magnitude", "new_stars": 1416, "stars": 12625, "owner": "magnitudedev", "forks": 1070},
-{"description": "The Rust package manager", "language": "Rust", "repo": "cargo", "new_stars": 12, "stars": 15894, "owner": "rust-lang", "forks": 3287},
-{"description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.", "language": "Rust", "repo": "mail", "new_stars": 932, "stars": 3481, "owner": "flectar", "forks": 318},
-{"description": "Empowering everyone to build reliable and efficient software.", "language": "Rust", "repo": "rust", "new_stars": 70, "stars": 122558, "owner": "rust-lang", "forks": 16656},
-{"description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.", "language": "Rust", "repo": "rustdesk", "new_stars": 278, "stars": 134009, "owner": "rustdesk", "forks": 21928},
-{"description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore", "language": "Rust", "repo": "ripgrep", "new_stars": 54, "stars": 70953, "owner": "BurntSushi", "forks": 3430},
-{"description": "An HTTP library for Rust", "language": "Rust", "repo": "hyper", "new_stars": 21, "stars": 16610, "owner": "hyperium", "forks": 1868},
-{"description": "Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.", "language": "Rust", "repo": "netwatch", "new_stars": 19, "stars": 4118, "owner": "matthart1983", "forks": 205},
-{"description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.", "language": "Rust", "repo": "cua", "new_stars": 342, "stars": 35082, "owner": "trycua", "forks": 2630},
-{"description": "The build system for coding agents.", "language": "Rust", "repo": "turborepo", "new_stars": 14, "stars": 31451, "owner": "vercel", "forks": 2520}
+{"description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.", "language": "Rust", "repo": "magnitude", "new_stars": 1409, "stars": 13138, "owner": "magnitudedev", "forks": 1105},
+{"description": "The Rust package manager", "language": "Rust", "repo": "cargo", "new_stars": 10, "stars": 15901, "owner": "rust-lang", "forks": 3283},
+{"description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.", "language": "Rust", "repo": "mail", "new_stars": 825, "stars": 3565, "owner": "flectar", "forks": 323},
+{"description": "Empowering everyone to build reliable and efficient software.", "language": "Rust", "repo": "rust", "new_stars": 52, "stars": 122583, "owner": "rust-lang", "forks": 16662},
+{"description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.", "language": "Rust", "repo": "rustdesk", "new_stars": 256, "stars": 134100, "owner": "rustdesk", "forks": 21966},
+{"description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore", "language": "Rust", "repo": "ripgrep", "new_stars": 68, "stars": 70973, "owner": "BurntSushi", "forks": 3430},
+{"description": "An HTTP library for Rust", "language": "Rust", "repo": "hyper", "new_stars": 22, "stars": 16615, "owner": "hyperium", "forks": 1871},
+{"description": "Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.", "language": "Rust", "repo": "netwatch", "new_stars": 20, "stars": 4131, "owner": "matthart1983", "forks": 206},
+{"description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.", "language": "Rust", "repo": "cua", "new_stars": 235, "stars": 35131, "owner": "trycua", "forks": 2632},
+{"description": "The build system for coding agents.", "language": "Rust", "repo": "turborepo", "new_stars": 15, "stars": 31454, "owner": "vercel", "forks": 2520}
 ]

@@ -1,15 +1,15 @@
 [
-{"description": "Mesh optimization library that makes meshes smaller and faster to render", "language": "C++", "repo": "meshoptimizer", "new_stars": 181, "stars": 9399, "owner": "zeux", "forks": 830},
-{"description": "Protocol Buffers - Google's data interchange format", "language": "C++", "repo": "protobuf", "new_stars": 7, "stars": 72226, "owner": "protocolbuffers", "forks": 16389},
-{"description": "Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.", "language": "C++", "repo": "Mooncake", "new_stars": 12, "stars": 7234, "owner": "kvcache-ai", "forks": 1603},
-{"description": "Local inference engine optimized for NVIDIA Blackwell", "language": "C++", "repo": "basalt", "new_stars": 527, "stars": 4928, "owner": "jesdga95", "forks": 963},
-{"description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.", "language": "C++", "repo": "Strata", "new_stars": 1758, "stars": 58489, "owner": "Niko1221", "forks": 6766},
-{"description": "ggml speech-to-text inference for 16+ model families", "language": "C++", "repo": "transcribe.cpp", "new_stars": 14, "stars": 2262, "owner": "handy-computer", "forks": 194},
-{"description": "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies", "language": "C++", "repo": "imgui", "new_stars": 27, "stars": 77437, "owner": "ocornut", "forks": 12113},
-{"description": "A local inference engine for Apple silicon, built around the model.", "language": "C++", "repo": "splash", "new_stars": 119, "stars": 3714, "owner": "incoai", "forks": 363},
-{"description": "ArduPlane, ArduCopter, ArduRover, ArduSub source", "language": "C++", "repo": "ardupilot", "new_stars": 15, "stars": 16524, "owner": "ArduPilot", "forks": 21951},
-{"description": "ROS 2 Navigation Framework and System", "language": "C++", "repo": "navigation2", "new_stars": 13, "stars": 5176, "owner": "ros-navigation", "forks": 2059},
-{"description": "\u4e3a Windows \u6253\u9020\u7684\u73b0\u4ee3\u6587\u4ef6\u7ba1\u7406\u5668\uff0c\u8ba9\u6d4f\u89c8\u3001\u641c\u7d22\u548c\u6574\u7406\u6587\u4ef6\u66f4\u987a\u624b\u3002 | QQ Group 1043250162", "language": "C++", "repo": "pulse", "new_stars": 54, "stars": 2550, "owner": "jimmgreen", "forks": 201},
-{"description": "A sleek, customizable desktop shell crafted for Wayland.", "language": "C++", "repo": "noctalia", "new_stars": 38, "stars": 12582, "owner": "noctalia-dev", "forks": 1072},
-{"description": "LLM inference in C/C++", "language": "C++", "repo": "llama.cpp", "new_stars": 277, "stars": 138438, "owner": "ggml-org", "forks": 26897}
+{"description": "Mesh optimization library that makes meshes smaller and faster to render", "language": "C++", "repo": "meshoptimizer", "new_stars": 159, "stars": 9423, "owner": "zeux", "forks": 832},
+{"description": "Protocol Buffers - Google's data interchange format", "language": "C++", "repo": "protobuf", "new_stars": 8, "stars": 72224, "owner": "protocolbuffers", "forks": 16388},
+{"description": "Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.", "language": "C++", "repo": "Mooncake", "new_stars": 14, "stars": 7237, "owner": "kvcache-ai", "forks": 1615},
+{"description": "Local inference engine optimized for NVIDIA Blackwell", "language": "C++", "repo": "basalt", "new_stars": 532, "stars": 5213, "owner": "jesdga95", "forks": 995},
+{"description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.", "language": "C++", "repo": "Strata", "new_stars": 1170, "stars": 59071, "owner": "Niko1221", "forks": 6827},
+{"description": "ggml speech-to-text inference for 16+ model families", "language": "C++", "repo": "transcribe.cpp", "new_stars": 16, "stars": 2267, "owner": "handy-computer", "forks": 193},
+{"description": "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies", "language": "C++", "repo": "imgui", "new_stars": 25, "stars": 77443, "owner": "ocornut", "forks": 12111},
+{"description": "A local inference engine for Apple silicon, built around the model.", "language": "C++", "repo": "splash", "new_stars": 94, "stars": 3772, "owner": "incoai", "forks": 368},
+{"description": "ArduPlane, ArduCopter, ArduRover, ArduSub source", "language": "C++", "repo": "ardupilot", "new_stars": 18, "stars": 16538, "owner": "ArduPilot", "forks": 21956},
+{"description": "ROS 2 Navigation Framework and System", "language": "C++", "repo": "navigation2", "new_stars": 14, "stars": 5185, "owner": "ros-navigation", "forks": 2061},
+{"description": "\u4e3a Windows \u6253\u9020\u7684\u73b0\u4ee3\u6587\u4ef6\u7ba1\u7406\u5668\uff0c\u8ba9\u6d4f\u89c8\u3001\u641c\u7d22\u548c\u6574\u7406\u6587\u4ef6\u66f4\u987a\u624b\u3002 | QQ Group 1043250162", "language": "C++", "repo": "pulse", "new_stars": 42, "stars": 2561, "owner": "jimmgreen", "forks": 201},
+{"description": "A sleek, customizable desktop shell crafted for Wayland.", "language": "C++", "repo": "noctalia", "new_stars": 35, "stars": 12599, "owner": "noctalia-dev", "forks": 1079},
+{"description": "LLM inference in C/C++", "language": "C++", "repo": "llama.cpp", "new_stars": 265, "stars": 138471, "owner": "ggml-org", "forks": 26933}
 ]

@@ -1,8 +1,11 @@
 [
-{"description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. \ud83d\ude80", "language": "Rust", "repo": "gpui", "new_stars": 649, "stars": 6184, "owner": "zed-industries", "forks": 532},
-{"description": "Minecraft 26.3 rewritten in Rust.", "language": "Rust", "repo": "horizon", "new_stars": 62, "stars": 12140, "owner": "horizon-rust", "forks": 2384},
-{"description": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.", "language": "Rust", "repo": "MangoDisk", "new_stars": 45, "stars": 7017, "owner": "harry0703", "forks": 496},
-{"description": "\u73b0\u4ee3 Windows \u4efb\u52a1\u7ba1\u7406\u5668 \u00b7 A modern task manager for Windows, built with Rust and GPUI Kit.", "language": "Rust", "repo": "Argus", "new_stars": 1458, "stars": 16745, "owner": "Ray-lea", "forks": 553},
-{"description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.", "language": "Rust", "repo": "magnitude", "new_stars": 837, "stars": 18581, "owner": "magnitudedev", "forks": 1550},
-{"description": "The open-source CapCut alternative (with MCP).", "language": "Rust", "repo": "Concat", "new_stars": 284, "stars": 27021, "owner": "jub0t", "forks": 3343}
+{"description": "Hundreds of models & providers. One command to find what runs on your hardware.", "language": "Rust", "repo": "llmfit", "new_stars": 202, "stars": 40177, "owner": "AlexsJones", "forks": 2758},
+{"description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. \ud83d\ude80", "language": "Rust", "repo": "gpui", "new_stars": 577, "stars": 6402, "owner": "zed-industries", "forks": 558},
+{"description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.", "language": "Rust", "repo": "usque-app", "new_stars": 326, "stars": 1442, "owner": "GeorgeXie2333", "forks": 230},
+{"description": "Lightweight coding agent that runs in your terminal", "language": "Rust", "repo": "codex", "new_stars": 155, "stars": 138266, "owner": "openai", "forks": 21886},
+{"description": "The open-source CapCut alternative (with MCP).", "language": "Rust", "repo": "Concat", "new_stars": 473, "stars": 27185, "owner": "jub0t", "forks": 3355},
+{"description": "\u73b0\u4ee3 Windows \u4efb\u52a1\u7ba1\u7406\u5668 \u00b7 A modern task manager for Windows, built with Rust and GPUI Kit.", "language": "Rust", "repo": "Argus", "new_stars": 1780, "stars": 18023, "owner": "Ray-lea", "forks": 599},
+{"description": "Minecraft 26.3 rewritten in Rust.", "language": "Rust", "repo": "horizon", "new_stars": 87, "stars": 12190, "owner": "horizon-rust", "forks": 2398},
+{"description": "\u03c0 RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection \u2014 all without a single pixel of video.", "language": "Rust", "repo": "RuView", "new_stars": 117, "stars": 107307, "owner": "ruvnet", "forks": 13970},
+{"description": "Verified Rust for low-level systems code", "language": "Rust", "repo": "verus", "new_stars": 23, "stars": 4185, "owner": "verus-lang", "forks": 280}
 ]

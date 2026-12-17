@@ -1,14 +1,11 @@
 [
-{"description": "Autonomous Hacking Agent for Red Team", "language": "Python", "repo": "Decepticon", "new_stars": 2614, "stars": 18150, "owner": "BitterSecurity", "forks": 3113},
-{"description": null, "language": "Python", "repo": "production-agentic-rag-course", "new_stars": 173, "stars": 10985, "owner": "jamwithai", "forks": 2360},
-{"description": "Community maintained hardware plugin for vLLM on Huawei Ascend", "language": "Python", "repo": "vllm-ascend", "new_stars": 6, "stars": 3394, "owner": "vllm-project", "forks": 3053},
-{"description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.", "language": "Python", "repo": "AiSOC", "new_stars": 54, "stars": 9044, "owner": "beenuar", "forks": 1004},
-{"description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.", "language": "Python", "repo": "agents", "new_stars": 221, "stars": 43856, "owner": "wshobson", "forks": 4641},
-{"description": "A Django content management system focused on flexibility and user experience", "language": "Python", "repo": "wagtail", "new_stars": 9, "stars": 20776, "owner": "wagtail", "forks": 4769},
-{"description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork", "language": "Python", "repo": "knowledge-work-plugins", "new_stars": 196, "stars": 38320, "owner": "anthropics", "forks": 4324},
-{"description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.", "language": "Python", "repo": "timesfm", "new_stars": 50, "stars": 36453, "owner": "google-research", "forks": 3613},
-{"description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.", "language": "Python", "repo": "openpilot", "new_stars": 359, "stars": 64858, "owner": "commaai", "forks": 11545},
-{"description": "all of the workflows of n8n i could find (also from the site itself)", "language": "Python", "repo": "n8n-workflows", "new_stars": 25, "stars": 57560, "owner": "Zie619", "forks": 7742},
-{"description": "Apache Superset is a Data Visualization and Data Exploration Platform", "language": "Python", "repo": "superset", "new_stars": 35, "stars": 75981, "owner": "apache", "forks": 18714},
-{"description": "Odoo. Open Source Apps To Grow Your Business.", "language": "Python", "repo": "odoo", "new_stars": 23, "stars": 56535, "owner": "odoo", "forks": 34584}
+{"description": "Skills for the Gemini API, SDK and model/agent interactions", "language": "Python", "repo": "gemini-skills", "new_stars": 242, "stars": 5615, "owner": "google-gemini", "forks": 623},
+{"description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.", "language": "Python", "repo": "openpilot", "new_stars": 359, "stars": 64915, "owner": "commaai", "forks": 11554},
+{"description": "Autonomous Hacking Agent for Red Team", "language": "Python", "repo": "Decepticon", "new_stars": 1432, "stars": 18552, "owner": "BitterSecurity", "forks": 3177},
+{"description": "Community maintained hardware plugin for vLLM on Huawei Ascend", "language": "Python", "repo": "vllm-ascend", "new_stars": 157, "stars": 3442, "owner": "vllm-project", "forks": 3063},
+{"description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork", "language": "Python", "repo": "knowledge-work-plugins", "new_stars": 196, "stars": 38346, "owner": "anthropics", "forks": 4328},
+{"description": "The best-benchmarked open-source AI memory system. And it's free.", "language": "Python", "repo": "mempalace", "new_stars": 18, "stars": 60974, "owner": "MemPalace", "forks": 7693},
+{"description": "Wan: Open and Advanced Large-Scale Video Generative Models", "language": "Python", "repo": "Wan2.1", "new_stars": 50, "stars": 17706, "owner": "Wan-Video", "forks": 4288},
+{"description": null, "language": "Python", "repo": "production-agentic-rag-course", "new_stars": 442, "stars": 11115, "owner": "jamwithai", "forks": 2372},
+{"description": "Apache Superset is a Data Visualization and Data Exploration Platform", "language": "Python", "repo": "superset", "new_stars": 35, "stars": 75989, "owner": "apache", "forks": 18714}
 ]

@@ -1,10 +1,11 @@
 [
-{"description": "A secure Python sandbox, written in Rust, for code written by AI.", "language": "Rust", "repo": "monty", "new_stars": 277, "stars": 10401, "owner": "pydantic", "forks": 623},
-{"description": "A simple, decentralized mesh VPN with WireGuard support.", "language": "Rust", "repo": "EasyTier", "new_stars": 26, "stars": 15997, "owner": "EasyTier", "forks": 1684},
-{"description": "All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).", "language": "Rust", "repo": "stalwart", "new_stars": 45, "stars": 17280, "owner": "stalwartlabs", "forks": 1171},
-{"description": "Turn your coding agents into research agents", "language": "Rust", "repo": "OpenResearch", "new_stars": 151, "stars": 9330, "owner": "alphaXiv", "forks": 684},
-{"description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows", "language": "Rust", "repo": "worktrunk", "new_stars": 19, "stars": 13155, "owner": "max-sixty", "forks": 545},
-{"description": "Cross-platform Rust rewrite of the GNU coreutils", "language": "Rust", "repo": "coreutils", "new_stars": 11, "stars": 24570, "owner": "uutils", "forks": 2337},
-{"description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust", "language": "Rust", "repo": "lightcraft", "new_stars": 34, "stars": 17298, "owner": "storytold", "forks": 6414},
-{"description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.", "language": "Rust", "repo": "agent-hud-open", "new_stars": 70, "stars": 2050, "owner": "jazzenchen", "forks": 214}
+{"description": "A secure Python sandbox, written in Rust, for code written by AI.", "language": "Rust", "repo": "monty", "new_stars": 277, "stars": 10419, "owner": "pydantic", "forks": 627},
+{"description": "Cross-platform Rust rewrite of the GNU coreutils", "language": "Rust", "repo": "coreutils", "new_stars": 11, "stars": 24570, "owner": "uutils", "forks": 2340},
+{"description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) \u00b7 \u5f00\u6e90\u5fae\u4fe1\u5ba2\u6237\u7aef", "language": "Rust", "repo": "agent-wechat", "new_stars": 1142, "stars": 1965, "owner": "thisnick", "forks": 918},
+{"description": "Durable, searchable memory of your past agent sessions.", "language": "Rust", "repo": "funes", "new_stars": 336, "stars": 1556, "owner": "huggingface", "forks": 113},
+{"description": "Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalone for Windows, macOS and Linux.", "language": "Rust", "repo": "KONTRA", "new_stars": 65, "stars": 226, "owner": "DerpcatMusic", "forks": 26},
+{"description": "Scalable datastore for metrics, events, and real-time analytics", "language": "Rust", "repo": "influxdb", "new_stars": 7, "stars": 31916, "owner": "influxdata", "forks": 3783},
+{"description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.", "language": "Rust", "repo": "mail", "new_stars": 114, "stars": 5609, "owner": "flectar", "forks": 358},
+{"description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust", "language": "Rust", "repo": "lightcraft", "new_stars": 34, "stars": 17311, "owner": "storytold", "forks": 6415},
+{"description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.", "language": "Rust", "repo": "servo", "new_stars": 18, "stars": 39191, "owner": "servo", "forks": 4012}
 ]
